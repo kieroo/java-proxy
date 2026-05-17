@@ -1,0 +1,5 @@
+server:
+  port: 8080
+proxy:
+  http-base-url: http://localhost:9000
+  ws-base-url: ws://localhost:9001
